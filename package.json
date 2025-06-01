@@ -1,0 +1,14 @@
+{
+  "name": "dataflow-toolkit",
+  "version": "2.1.0",
+  "description": "A powerful JavaScript utility library for data manipulation",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node test/runner.js",
+    "build": "node scripts/build.js"
+  },
+  "keywords": ["utilities", "data", "math", "string", "array"],
+  "author": "DataFlow Team",
+  "license": "MIT"
+}
